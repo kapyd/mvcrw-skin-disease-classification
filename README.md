@@ -4,7 +4,7 @@ A multi-view, class-reliability weighted ensemble (MV-CRW) for classifying six e
 
 Final project, Introduction to Machine Learning. Group 10: Reza Dwi Rahayu, Kahfi Galih Putra Yudha, Chyntia Dwi Rahma. Lecturer: Mohammad Iqbal, S.Si., M.Si., Ph.D.
 
-Paper (Overleaf): `<add Overleaf link>`
+Paper (Overleaf): `https://www.overleaf.com/project/6b1ead3d0d2bcc6808f17ac3/share#65dd0e54c146019f80496d1cb41a54801a470249f4d2fdb4`
 
 ## Question
 
